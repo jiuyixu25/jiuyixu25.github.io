@@ -343,68 +343,6 @@ section[id]{scroll-margin-top:72px;}
           <div class="meta"><span class="venue">WACV 2027</span><a class="plink" href="https://arxiv.org/abs/2610.22146" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/FastVLA" target="_blank" rel="noopener">Code ↗</a></div>
         </div>
       </article>
-
-      <article class="pcard" id="vlaquantbench">
-        <div class="pfig img"><a href="vlaquantbench.jpg" target="_blank" rel="noopener" aria-label="Open the VLAQuantBench figure at full size"><img src="vlaquantbench.jpg" alt="VLAQuantBench overview — evaluation axes across VLA models, quantization formats, layer scopes and benchmarks" width="1600" height="528" loading="lazy" decoding="async" onerror="this.closest('.pfig').classList.add('noimg')"></a><span class="pfig-ph">VLAQuantBench</span></div>
-        <div class="pbody">
-          <h3>VLAQuantBench</h3>
-          <div class="tags"><span class="tag">VLA</span><span class="tag">Quantization</span><span class="tag">PTQ Benchmark</span></div>
-          <p>A controlled closed-loop evaluation of post-training quantization (PTQ) for VLA models: 409 runs and
-          94,574 simulation episodes covering OpenVLA-OFT, π<sub>0</sub>, π<sub>0.5</sub> and X-VLA on LIBERO, with
-          X-VLA further evaluated on SIMPLER, CALVIN and VLABench. Holding a shared round-to-nearest quantizer
-          fixed while varying numerical format and layer scope, it shows that quantization sensitivity is neither
-          monotone nor additive. Under uncalibrated W4A4, expanding a π<sub>0.5</sub> action-head subset from 126
-          to 167 quantized layers raises success from 7.0% to 70.5%.</p>
-          <div class="meta"><span class="status">Under Review</span><a class="plink" href="https://arxiv.org/abs/2609.25376" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/VLAQuantBench" target="_blank" rel="noopener">Code ↗</a></div>
-        </div>
-      </article>
-
-      <article class="pcard" id="prede">
-        <div class="pfig img"><a href="prede.jpg" target="_blank" rel="noopener" aria-label="Open the PreDE figure at full size"><img src="prede.jpg" alt="PreDE overview — closed-loop calibration, offline prediction and real-robot validation" width="1600" height="635" loading="lazy" decoding="async" onerror="this.closest('.pfig').classList.add('noimg')"></a><span class="pfig-ph">PreDE</span></div>
-        <div class="pbody">
-          <h3>PreDE</h3>
-          <div class="tags"><span class="tag">WAM</span><span class="tag">Quantization</span><span class="tag">Offline Prediction</span></div>
-          <p>PreDE (Predict Before You Deploy) is a policy-calibrated framework that predicts whether a
-          quantization configuration will degrade a world action model's task performance before it is ever run
-          in closed loop. On 28 held-out configurations from two policies, PreDE issued 21 decisions (75%
-          coverage) before observing any closed-loop outcome, all matching the observed labels. In 450 Franka
-          Research 3 trials, every configuration assigned to a high-deviation group showed significant
-          degradation, while W4A4 on the real robot delivered a 1.37× action-query speedup and about 44% lower
-          peak memory.</p>
-          <div class="meta"><span class="status">Under Review</span><a class="plink" href="https://arxiv.org/abs/2609.19441" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/PreDE" target="_blank" rel="noopener">Code ↗</a></div>
-        </div>
-      </article>
-
-      <article class="pcard" id="curewm">
-        <div class="pfig img"><a href="curewm.jpg" target="_blank" rel="noopener" aria-label="Open the CureWM figure at full size"><img src="curewm.jpg" alt="CureWM overview — execution-verified counterfactual actions used to post-train a released world model" width="1600" height="673" loading="lazy" decoding="async" onerror="this.closest('.pfig').classList.add('noimg')"></a><span class="pfig-ph">CureWM</span></div>
-        <div class="pbody">
-          <h3>CureWM</h3>
-          <div class="tags"><span class="tag">World Models</span><span class="tag">Robot Learning</span><span class="tag">Failure Data</span></div>
-          <p>Across four released checkpoints from two architecture families, robot world models respond weakly to
-          action changes and predict success-like outcomes for verified failures. CureWM repairs released
-          checkpoints without changing their architecture or training objective: it perturbs successful
-          demonstrations across a severity grid, verifies the outcomes by execution in simulation or on hardware,
-          and fine-tunes on the resulting failures and surviving successes alongside nominal data. On 484
-          held-out LIBERO failure counterfactuals, optimism falls from 80% after fine-tuning on the official data
-          to 38% on average across four CureWM models, and on a physical robot arm, success-like failure
-          predictions drop from 90% to 33%.</p>
-          <div class="meta"><span class="status">Under Review</span><a class="plink" href="https://arxiv.org/abs/2610.09134" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/CureWM" target="_blank" rel="noopener">Code ↗</a></div>
-        </div>
-      </article>
-
-      <article class="pcard" id="lowdiff">
-        <div class="pfig img"><a href="lowdiff.jpg" target="_blank" rel="noopener" aria-label="Open the LowDiff figure at full size"><img src="lowdiff.jpg" alt="LowDiff model architecture — one U-Net shared across resolutions; each higher-resolution stage is conditioned on the upsampled lower-resolution noisy image" width="1600" height="889" loading="lazy" decoding="async" onerror="this.closest('.pfig').classList.add('noimg')"></a><span class="pfig-ph">LowDiff</span></div>
-        <div class="pbody">
-          <h3>LowDiff</h3>
-          <div class="tags"><span class="tag">Diffusion</span><span class="tag">Efficient Sampling</span><span class="tag">Image Generation</span></div>
-          <p>A cascaded diffusion framework that generates increasingly higher-resolution outputs, but replaces
-          the usual stack of stage-specific models with a single unified model that progressively refines images
-          from low to target resolution. Across CIFAR-10, FFHQ and ImageNet (conditional and unconditional) it
-          delivers 50–80% throughput gains while maintaining quality, e.g. FID 1.94 on conditional CIFAR-10 and
-          FID 1.59 on ImageNet-256 (LightningDiT-XL/1).</p>
-          <div class="meta"><span class="status">Preprint</span><a class="plink" href="https://arxiv.org/abs/2509.15342" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/LowDiff" target="_blank" rel="noopener">Code ↗</a></div>
-        </div>
-      </article>
     </div>
   </section>
 
