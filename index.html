@@ -215,11 +215,11 @@ section[id]{scroll-margin-top:72px;}
     <div class="nav-right">
       <div class="nav-links" id="nav-links">
         <a href="#about">About</a>
-        <a href="#experience">Experience</a>
-        <a href="#publications">Publications</a>
-        <a href="#projects">Projects</a>
-        <a href="#awards">Awards</a>
         <a href="#news">News</a>
+        <a href="#projects">Projects</a>
+        <a href="#publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#awards">Awards</a>
         <a href="#contact">Contact</a>
       </div>
       <button id="theme-toggle" type="button" aria-label="Toggle dark mode"></button>
@@ -290,58 +290,121 @@ section[id]{scroll-margin-top:72px;}
     </div>
   </section>
 
-  <!-- ===== Education & Experience ===== -->
-  <section id="experience">
-    <span class="kicker">Background</span>
-    <h2 class="title">Education &amp; Experience</h2>
+  <!-- ===== News ===== -->
+  <section id="news">
+    <span class="kicker">Updates</span>
+    <h2 class="title">News</h2>
+    <ul class="news">
+      <li><span class="date">Dec 18, 2026</span><span class="what">"Repeated Warnings, Divergent Responses: Protective Behavior, Trust, and Risk Perception in a Tornado Emergency Response" was accepted to CHI 2027.</span></li>
+      <li><span class="date">Dec 4, 2026</span><span class="what">Passed my Ph.D. thesis proposal, "Task-Grounded Efficiency for Robot Foundation Models."</span></li>
+      <li><span class="date">Dec 3, 2026</span><span class="what">Accepted to the WACV 2027 Doctoral Consortium.</span></li>
+      <li><span class="date">Oct 2026</span><span class="what">"CuraEval: Evaluating Demonstration Curation on Mixed-Skill Robot Data" was accepted to the "Oops, I Erred" workshop at CoRL 2026.</span></li>
+      <li><span class="date">Oct 2026</span><span class="what">"FastVLA: Task-Conditioned and Temporally Adaptive Visual Token Compression for Efficient Vision-Language-Action Models" was accepted to WACV 2027.</span></li>
+      <li><span class="date">Aug 21, 2026</span><span class="what">Completed my Robotics internship at Prime Robotics.</span></li>
+    </ul>
+    <details class="news-more">
+      <summary>Earlier news (15)</summary>
+      <ul class="news">
+        <li><span class="date">Jun 8, 2026</span><span class="what">Received an NVIDIA Academic Grant.</span></li>
+        <li><span class="date">May 18, 2026</span><span class="what">Started as a Robotics Intern at Prime Robotics.</span></li>
+        <li><span class="date">May 11, 2026</span><span class="what">Passed my Ph.D. qualifying exam.</span></li>
+        <li><span class="date">Apr 10, 2026</span><span class="what">Recognized as an Outstanding Reviewer of 2025 by the Journal of Computing in Civil Engineering.</span></li>
+        <li><span class="date">Mar 18–21, 2026</span><span class="what">Presented "EgoGen: Generating Egocentric Images on Construction Sites Using Diffusion Model" at CRC 2026.</span></li>
+        <li><span class="date">Dec 7–10, 2025</span><span class="what">Presented "GenVision: Enhancing Construction Safety Monitoring with Synthetic Image Generation" at WSC 2025.</span></li>
+        <li><span class="date">Aug 2025</span><span class="what">Received the 2025 ASCE Best Data Award.</span></li>
+        <li><span class="date">Apr 24, 2025</span><span class="what">Gave an invited talk "Multiscale Conditional Diffusion on Image Generation" at Colorado School of Mines, hosted by the IEEE Student Branch.</span></li>
+        <li><span class="date">Aug 2024</span><span class="what">Began the Ph.D. program in Robotics at Colorado School of Mines, advised by Dr. Yangming Shi.</span></li>
+        <li><span class="date">Jul 28–31, 2024</span><span class="what">Presented "An Open-Vocabulary Framework for Efficient 2D–3D Visual Data Annotation in Indoor and Outdoor Built Environments" at i3CE 2024.</span></li>
+        <li><span class="date">May 2024</span><span class="what">Earned an M.S. in Computer Science from the University of Southern California.</span></li>
+        <li><span class="date">Feb 11–13, 2024</span><span class="what">Presented "A Hybrid 2D–3D Zero-shot Framework for Photogrammetric Data Segmentation" at Geo Week 2024.</span></li>
+        <li><span class="date">Nov 27–Dec 1, 2023</span><span class="what">Presented "USC-ICT Semantic Terrain Points Labeling System" at I/ITSEC 2023.</span></li>
+        <li><span class="date">Jun 2023</span><span class="what">Started as a student research intern at USC-ICT (Geospatial Terrain Research Group), supervised by Dr. Meida Chen.</span></li>
+        <li><span class="date">Aug 2022</span><span class="what">Began the M.S. program in Computer Science at the University of Southern California.</span></li>
+      </ul>
+    </details>
+  </section>
 
-    <h3 class="subhead">Education</h3>
-    <div class="cv-list">
-      <div class="entry">
-        <div class="entry-head"><span class="t">Ph.D. in Robotics</span><span class="d">2024 – Present</span></div>
-        <p class="sub">Colorado School of Mines, Golden, CO · Advisor: Dr. Yangming Shi</p>
-      </div>
-      <div class="entry">
-        <div class="entry-head"><span class="t">M.S. in Computer Science</span><span class="d">2022 – 2024</span></div>
-        <p class="sub">University of Southern California, Los Angeles, CA</p>
-      </div>
-      <div class="entry">
-        <div class="entry-head"><span class="t">B.E. in Software Engineering</span><span class="d">2017 – 2021</span></div>
-        <p class="sub">Dalian University of Technology, Dalian, China</p>
-      </div>
-    </div>
+  <!-- ===== Projects ===== -->
+  <section id="projects">
+    <span class="kicker">Selected Work</span>
+    <h2 class="title">Projects</h2>
+    <div class="projects-list">
 
-    <h3 class="subhead">Research Experience</h3>
-    <div class="cv-list">
-      <div class="entry">
-        <div class="entry-head"><span class="t">Graduate Research Assistant — Yangming Research Group</span><span class="d">Aug 2024 – Present</span></div>
-        <p class="sub">Colorado School of Mines, Golden, CO · Advisor: Dr. Yangming Shi</p>
-        <ul>
-          <li>Improve the efficiency of embodied foundation models, including vision-language-action (VLA) and world action models (WAMs), in a training-free manner.</li>
-          <li>Accelerate inference through token compression, post-training quantization, and efficient sampling without compromising closed-loop task performance.</li>
-          <li>Apply computer vision and generative modeling to construction.</li>
-        </ul>
-      </div>
-      <div class="entry">
-        <div class="entry-head"><span class="t">Research Assistant (Intern) — Geospatial Terrain Research Group, USC-ICT</span><span class="d">Jun 2023 – Jun 2024</span></div>
-        <p class="sub">USC Institute for Creative Technologies, Los Angeles, CA · Advisor: Dr. Meida Chen</p>
-        <ul>
-          <li>Developed open-vocabulary frameworks for automated 2D and 3D data annotation and segmentation.</li>
-          <li>Reconstructed large-scale 3D terrain with Gaussian splatting and incrementally updated scenes from new imagery.</li>
-        </ul>
-      </div>
-    </div>
+      <article class="pcard" id="fastvla">
+        <div class="pfig img"><a href="FastVLA.jpg" target="_blank" rel="noopener" aria-label="Open the FastVLA figure at full size"><img src="FastVLA.jpg" alt="FastVLA overview" width="2248" height="704" loading="lazy" decoding="async" onerror="this.closest('.pfig').classList.add('noimg')"></a><span class="pfig-ph">FastVLA</span></div>
+        <div class="pbody">
+          <h3>FastVLA</h3>
+          <div class="tags"><span class="tag">VLA</span><span class="tag">Token Compression</span><span class="tag">Training-Free</span></div>
+          <p>A training-free, task-aware, and temporally adaptive visual-token compression framework for
+          efficient closed-loop VLA inference. Across OpenVLA, OpenVLA-OFT and CogACT on LIBERO and SIMPLER it
+          reduces LLM-backbone FLOPs by 35–59% and action latency by 9–32% (1.09×–1.46× speedup) while
+          maintaining task success. On a physical Franka Research 3 robot it cuts action-prediction latency by
+          20% (1.25× speedup) at comparable success.</p>
+          <div class="meta"><span class="venue">WACV 2027</span><a class="plink" href="https://arxiv.org/abs/2610.22146" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/FastVLA" target="_blank" rel="noopener">Code ↗</a></div>
+        </div>
+      </article>
 
-    <h3 class="subhead">Industry Experience</h3>
-    <div class="cv-list">
-      <div class="entry">
-        <div class="entry-head"><span class="t">Robotics Intern — Prime Robotics</span><span class="d">May 2026 – Aug 2026</span></div>
-        <p class="sub">Denver, CO · Manager: Ryan Austin</p>
-        <ul>
-          <li>Developed and maintained core components of a real-time multi-agent path-planning system coordinating 10+ robots in production.</li>
-          <li>Built LLM-driven robot agents via the Model Context Protocol (MCP), enabling robots to reason about and execute tasks from their own embodied perspective.</li>
-        </ul>
-      </div>
+      <article class="pcard" id="vlaquantbench">
+        <div class="pfig img"><a href="vlaquantbench.jpg" target="_blank" rel="noopener" aria-label="Open the VLAQuantBench figure at full size"><img src="vlaquantbench.jpg" alt="VLAQuantBench overview — evaluation axes across VLA models, quantization formats, layer scopes and benchmarks" width="1600" height="528" loading="lazy" decoding="async" onerror="this.closest('.pfig').classList.add('noimg')"></a><span class="pfig-ph">VLAQuantBench</span></div>
+        <div class="pbody">
+          <h3>VLAQuantBench</h3>
+          <div class="tags"><span class="tag">VLA</span><span class="tag">Quantization</span><span class="tag">PTQ Benchmark</span></div>
+          <p>A controlled closed-loop evaluation of post-training quantization (PTQ) for VLA models: 409 runs and
+          94,574 simulation episodes covering OpenVLA-OFT, π<sub>0</sub>, π<sub>0.5</sub> and X-VLA on LIBERO, with
+          X-VLA further evaluated on SIMPLER, CALVIN and VLABench. Holding a shared round-to-nearest quantizer
+          fixed while varying numerical format and layer scope, it shows that quantization sensitivity is neither
+          monotone nor additive. Under uncalibrated W4A4, expanding a π<sub>0.5</sub> action-head subset from 126
+          to 167 quantized layers raises success from 7.0% to 70.5%.</p>
+          <div class="meta"><span class="status">Under Review</span><a class="plink" href="https://arxiv.org/abs/2609.25376" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/VLAQuantBench" target="_blank" rel="noopener">Code ↗</a></div>
+        </div>
+      </article>
+
+      <article class="pcard" id="prede">
+        <div class="pfig img"><a href="prede.jpg" target="_blank" rel="noopener" aria-label="Open the PreDE figure at full size"><img src="prede.jpg" alt="PreDE overview — closed-loop calibration, offline prediction and real-robot validation" width="1600" height="635" loading="lazy" decoding="async" onerror="this.closest('.pfig').classList.add('noimg')"></a><span class="pfig-ph">PreDE</span></div>
+        <div class="pbody">
+          <h3>PreDE</h3>
+          <div class="tags"><span class="tag">WAM</span><span class="tag">Quantization</span><span class="tag">Offline Prediction</span></div>
+          <p>PreDE (Predict Before You Deploy) is a policy-calibrated framework that predicts whether a
+          quantization configuration will degrade a world action model's task performance before it is ever run
+          in closed loop. On 28 held-out configurations from two policies, PreDE issued 21 decisions (75%
+          coverage) before observing any closed-loop outcome, all matching the observed labels. In 450 Franka
+          Research 3 trials, every configuration assigned to a high-deviation group showed significant
+          degradation, while W4A4 on the real robot delivered a 1.37× action-query speedup and about 44% lower
+          peak memory.</p>
+          <div class="meta"><span class="status">Under Review</span><a class="plink" href="https://arxiv.org/abs/2609.19441" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/PreDE" target="_blank" rel="noopener">Code ↗</a></div>
+        </div>
+      </article>
+
+      <article class="pcard" id="curewm">
+        <div class="pfig img"><a href="curewm.jpg" target="_blank" rel="noopener" aria-label="Open the CureWM figure at full size"><img src="curewm.jpg" alt="CureWM overview — execution-verified counterfactual actions used to post-train a released world model" width="1600" height="673" loading="lazy" decoding="async" onerror="this.closest('.pfig').classList.add('noimg')"></a><span class="pfig-ph">CureWM</span></div>
+        <div class="pbody">
+          <h3>CureWM</h3>
+          <div class="tags"><span class="tag">World Models</span><span class="tag">Robot Learning</span><span class="tag">Failure Data</span></div>
+          <p>Across four released checkpoints from two architecture families, robot world models respond weakly to
+          action changes and predict success-like outcomes for verified failures. CureWM repairs released
+          checkpoints without changing their architecture or training objective: it perturbs successful
+          demonstrations across a severity grid, verifies the outcomes by execution in simulation or on hardware,
+          and fine-tunes on the resulting failures and surviving successes alongside nominal data. On 484
+          held-out LIBERO failure counterfactuals, optimism falls from 80% after fine-tuning on the official data
+          to 38% on average across four CureWM models, and on a physical robot arm, success-like failure
+          predictions drop from 90% to 33%.</p>
+          <div class="meta"><span class="status">Under Review</span><a class="plink" href="https://arxiv.org/abs/2610.09134" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/CureWM" target="_blank" rel="noopener">Code ↗</a></div>
+        </div>
+      </article>
+
+      <article class="pcard" id="lowdiff">
+        <div class="pfig img"><a href="lowdiff.jpg" target="_blank" rel="noopener" aria-label="Open the LowDiff figure at full size"><img src="lowdiff.jpg" alt="LowDiff model architecture — one U-Net shared across resolutions; each higher-resolution stage is conditioned on the upsampled lower-resolution noisy image" width="1600" height="889" loading="lazy" decoding="async" onerror="this.closest('.pfig').classList.add('noimg')"></a><span class="pfig-ph">LowDiff</span></div>
+        <div class="pbody">
+          <h3>LowDiff</h3>
+          <div class="tags"><span class="tag">Diffusion</span><span class="tag">Efficient Sampling</span><span class="tag">Image Generation</span></div>
+          <p>A cascaded diffusion framework that generates increasingly higher-resolution outputs, but replaces
+          the usual stack of stage-specific models with a single unified model that progressively refines images
+          from low to target resolution. Across CIFAR-10, FFHQ and ImageNet (conditional and unconditional) it
+          delivers 50–80% throughput gains while maintaining quality, e.g. FID 1.94 on conditional CIFAR-10 and
+          FID 1.59 on ImageNet-256 (LightningDiT-XL/1).</p>
+          <div class="meta"><span class="status">Preprint</span><a class="plink" href="https://arxiv.org/abs/2509.15342" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/LowDiff" target="_blank" rel="noopener">Code ↗</a></div>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -497,87 +560,58 @@ section[id]{scroll-margin-top:72px;}
     </div>
   </section>
 
-  <!-- ===== Projects ===== -->
-  <section id="projects">
-    <span class="kicker">Selected Work</span>
-    <h2 class="title">Projects</h2>
-    <div class="projects-list">
+  <!-- ===== Education & Experience ===== -->
+  <section id="experience">
+    <span class="kicker">Background</span>
+    <h2 class="title">Education &amp; Experience</h2>
 
-      <article class="pcard" id="fastvla">
-        <div class="pfig img"><a href="FastVLA.jpg" target="_blank" rel="noopener" aria-label="Open the FastVLA figure at full size"><img src="FastVLA.jpg" alt="FastVLA overview" width="2248" height="704" loading="lazy" decoding="async" onerror="this.closest('.pfig').classList.add('noimg')"></a><span class="pfig-ph">FastVLA</span></div>
-        <div class="pbody">
-          <h3>FastVLA</h3>
-          <div class="tags"><span class="tag">VLA</span><span class="tag">Token Compression</span><span class="tag">Training-Free</span></div>
-          <p>A training-free, task-aware, and temporally adaptive visual-token compression framework for
-          efficient closed-loop VLA inference. Across OpenVLA, OpenVLA-OFT and CogACT on LIBERO and SIMPLER it
-          reduces LLM-backbone FLOPs by 35–59% and action latency by 9–32% (1.09×–1.46× speedup) while
-          maintaining task success. On a physical Franka Research 3 robot it cuts action-prediction latency by
-          20% (1.25× speedup) at comparable success.</p>
-          <div class="meta"><span class="venue">WACV 2027</span><a class="plink" href="https://arxiv.org/abs/2610.22146" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/FastVLA" target="_blank" rel="noopener">Code ↗</a></div>
-        </div>
-      </article>
+    <h3 class="subhead">Education</h3>
+    <div class="cv-list">
+      <div class="entry">
+        <div class="entry-head"><span class="t">Ph.D. in Robotics</span><span class="d">2024 – Present</span></div>
+        <p class="sub">Colorado School of Mines, Golden, CO · Advisor: Dr. Yangming Shi</p>
+      </div>
+      <div class="entry">
+        <div class="entry-head"><span class="t">M.S. in Computer Science</span><span class="d">2022 – 2024</span></div>
+        <p class="sub">University of Southern California, Los Angeles, CA</p>
+      </div>
+      <div class="entry">
+        <div class="entry-head"><span class="t">B.E. in Software Engineering</span><span class="d">2017 – 2021</span></div>
+        <p class="sub">Dalian University of Technology, Dalian, China</p>
+      </div>
+    </div>
 
-      <article class="pcard" id="vlaquantbench">
-        <div class="pfig img"><a href="vlaquantbench.jpg" target="_blank" rel="noopener" aria-label="Open the VLAQuantBench figure at full size"><img src="vlaquantbench.jpg" alt="VLAQuantBench overview — evaluation axes across VLA models, quantization formats, layer scopes and benchmarks" width="1600" height="528" loading="lazy" decoding="async" onerror="this.closest('.pfig').classList.add('noimg')"></a><span class="pfig-ph">VLAQuantBench</span></div>
-        <div class="pbody">
-          <h3>VLAQuantBench</h3>
-          <div class="tags"><span class="tag">VLA</span><span class="tag">Quantization</span><span class="tag">PTQ Benchmark</span></div>
-          <p>A controlled closed-loop evaluation of post-training quantization (PTQ) for VLA models: 409 runs and
-          94,574 simulation episodes covering OpenVLA-OFT, π<sub>0</sub>, π<sub>0.5</sub> and X-VLA on LIBERO, with
-          X-VLA further evaluated on SIMPLER, CALVIN and VLABench. Holding a shared round-to-nearest quantizer
-          fixed while varying numerical format and layer scope, it shows that quantization sensitivity is neither
-          monotone nor additive. Under uncalibrated W4A4, expanding a π<sub>0.5</sub> action-head subset from 126
-          to 167 quantized layers raises success from 7.0% to 70.5%.</p>
-          <div class="meta"><span class="status">Under Review</span><a class="plink" href="https://arxiv.org/abs/2609.25376" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/VLAQuantBench" target="_blank" rel="noopener">Code ↗</a></div>
-        </div>
-      </article>
+    <h3 class="subhead">Research Experience</h3>
+    <div class="cv-list">
+      <div class="entry">
+        <div class="entry-head"><span class="t">Graduate Research Assistant — Yangming Research Group</span><span class="d">Aug 2024 – Present</span></div>
+        <p class="sub">Colorado School of Mines, Golden, CO · Advisor: Dr. Yangming Shi</p>
+        <ul>
+          <li>Improve the efficiency of embodied foundation models, including vision-language-action (VLA) and world action models (WAMs), in a training-free manner.</li>
+          <li>Accelerate inference through token compression, post-training quantization, and efficient sampling without compromising closed-loop task performance.</li>
+          <li>Apply computer vision and generative modeling to construction.</li>
+        </ul>
+      </div>
+      <div class="entry">
+        <div class="entry-head"><span class="t">Research Assistant (Intern) — Geospatial Terrain Research Group, USC-ICT</span><span class="d">Jun 2023 – Jun 2024</span></div>
+        <p class="sub">USC Institute for Creative Technologies, Los Angeles, CA · Advisor: Dr. Meida Chen</p>
+        <ul>
+          <li>Developed open-vocabulary frameworks for automated 2D and 3D data annotation and segmentation.</li>
+          <li>Reconstructed large-scale 3D terrain with Gaussian splatting and incrementally updated scenes from new imagery.</li>
+        </ul>
+      </div>
+    </div>
 
-      <article class="pcard" id="prede">
-        <div class="pfig img"><a href="prede.jpg" target="_blank" rel="noopener" aria-label="Open the PreDE figure at full size"><img src="prede.jpg" alt="PreDE overview — closed-loop calibration, offline prediction and real-robot validation" width="1600" height="635" loading="lazy" decoding="async" onerror="this.closest('.pfig').classList.add('noimg')"></a><span class="pfig-ph">PreDE</span></div>
-        <div class="pbody">
-          <h3>PreDE</h3>
-          <div class="tags"><span class="tag">WAM</span><span class="tag">Quantization</span><span class="tag">Offline Prediction</span></div>
-          <p>PreDE (Predict Before You Deploy) is a policy-calibrated framework that predicts whether a
-          quantization configuration will degrade a world action model's task performance before it is ever run
-          in closed loop. On 28 held-out configurations from two policies, PreDE issued 21 decisions (75%
-          coverage) before observing any closed-loop outcome, all matching the observed labels. In 450 Franka
-          Research 3 trials, every configuration assigned to a high-deviation group showed significant
-          degradation, while W4A4 on the real robot delivered a 1.37× action-query speedup and about 44% lower
-          peak memory.</p>
-          <div class="meta"><span class="status">Under Review</span><a class="plink" href="https://arxiv.org/abs/2609.19441" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/PreDE" target="_blank" rel="noopener">Code ↗</a></div>
-        </div>
-      </article>
-
-      <article class="pcard" id="curewm">
-        <div class="pfig img"><a href="curewm.jpg" target="_blank" rel="noopener" aria-label="Open the CureWM figure at full size"><img src="curewm.jpg" alt="CureWM overview — execution-verified counterfactual actions used to post-train a released world model" width="1600" height="673" loading="lazy" decoding="async" onerror="this.closest('.pfig').classList.add('noimg')"></a><span class="pfig-ph">CureWM</span></div>
-        <div class="pbody">
-          <h3>CureWM</h3>
-          <div class="tags"><span class="tag">World Models</span><span class="tag">Robot Learning</span><span class="tag">Failure Data</span></div>
-          <p>Across four released checkpoints from two architecture families, robot world models respond weakly to
-          action changes and predict success-like outcomes for verified failures. CureWM repairs released
-          checkpoints without changing their architecture or training objective: it perturbs successful
-          demonstrations across a severity grid, verifies the outcomes by execution in simulation or on hardware,
-          and fine-tunes on the resulting failures and surviving successes alongside nominal data. On 484
-          held-out LIBERO failure counterfactuals, optimism falls from 80% after fine-tuning on the official data
-          to 38% on average across four CureWM models, and on a physical robot arm, success-like failure
-          predictions drop from 90% to 33%.</p>
-          <div class="meta"><span class="status">Under Review</span><a class="plink" href="https://arxiv.org/abs/2610.09134" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/CureWM" target="_blank" rel="noopener">Code ↗</a></div>
-        </div>
-      </article>
-
-      <article class="pcard" id="lowdiff">
-        <div class="pfig img"><a href="lowdiff.jpg" target="_blank" rel="noopener" aria-label="Open the LowDiff figure at full size"><img src="lowdiff.jpg" alt="LowDiff model architecture — one U-Net shared across resolutions; each higher-resolution stage is conditioned on the upsampled lower-resolution noisy image" width="1600" height="889" loading="lazy" decoding="async" onerror="this.closest('.pfig').classList.add('noimg')"></a><span class="pfig-ph">LowDiff</span></div>
-        <div class="pbody">
-          <h3>LowDiff</h3>
-          <div class="tags"><span class="tag">Diffusion</span><span class="tag">Efficient Sampling</span><span class="tag">Image Generation</span></div>
-          <p>A cascaded diffusion framework that generates increasingly higher-resolution outputs, but replaces
-          the usual stack of stage-specific models with a single unified model that progressively refines images
-          from low to target resolution. Across CIFAR-10, FFHQ and ImageNet (conditional and unconditional) it
-          delivers 50–80% throughput gains while maintaining quality, e.g. FID 1.94 on conditional CIFAR-10 and
-          FID 1.59 on ImageNet-256 (LightningDiT-XL/1).</p>
-          <div class="meta"><span class="status">Preprint</span><a class="plink" href="https://arxiv.org/abs/2509.15342" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/LowDiff" target="_blank" rel="noopener">Code ↗</a></div>
-        </div>
-      </article>
+    <h3 class="subhead">Industry Experience</h3>
+    <div class="cv-list">
+      <div class="entry">
+        <div class="entry-head"><span class="t">Robotics Intern — Prime Robotics</span><span class="d">May 2026 – Aug 2026</span></div>
+        <p class="sub">Denver, CO · Manager: Ryan Austin</p>
+        <ul>
+          <li>Developed and maintained core components of a real-time multi-agent path-planning system coordinating 10+ robots in production.</li>
+          <li>Built LLM-driven robot agents via the Model Context Protocol (MCP), enabling robots to reason about and execute tasks from their own embodied perspective.</li>
+        </ul>
+      </div>
     </div>
   </section>
 
@@ -604,40 +638,6 @@ section[id]{scroll-margin-top:72px;}
       <span class="venue-chip">Int'l Journal of Data Science &amp; Analytics</span>
       <span class="venue-chip">J. Computing in Civil Engineering</span>
     </div>
-  </section>
-
-  <!-- ===== News ===== -->
-  <section id="news">
-    <span class="kicker">Updates</span>
-    <h2 class="title">News</h2>
-    <ul class="news">
-      <li><span class="date">Dec 18, 2026</span><span class="what">"Repeated Warnings, Divergent Responses: Protective Behavior, Trust, and Risk Perception in a Tornado Emergency Response" was accepted to CHI 2027.</span></li>
-      <li><span class="date">Dec 4, 2026</span><span class="what">Passed my Ph.D. thesis proposal, "Task-Grounded Efficiency for Robot Foundation Models."</span></li>
-      <li><span class="date">Dec 3, 2026</span><span class="what">Accepted to the WACV 2027 Doctoral Consortium.</span></li>
-      <li><span class="date">Oct 2026</span><span class="what">"CuraEval: Evaluating Demonstration Curation on Mixed-Skill Robot Data" was accepted to the "Oops, I Erred" workshop at CoRL 2026.</span></li>
-      <li><span class="date">Oct 2026</span><span class="what">"FastVLA: Task-Conditioned and Temporally Adaptive Visual Token Compression for Efficient Vision-Language-Action Models" was accepted to WACV 2027.</span></li>
-      <li><span class="date">Aug 21, 2026</span><span class="what">Completed my Robotics internship at Prime Robotics.</span></li>
-    </ul>
-    <details class="news-more">
-      <summary>Earlier news (15)</summary>
-      <ul class="news">
-        <li><span class="date">Jun 8, 2026</span><span class="what">Received an NVIDIA Academic Grant.</span></li>
-        <li><span class="date">May 18, 2026</span><span class="what">Started as a Robotics Intern at Prime Robotics.</span></li>
-        <li><span class="date">May 11, 2026</span><span class="what">Passed my Ph.D. qualifying exam.</span></li>
-        <li><span class="date">Apr 10, 2026</span><span class="what">Recognized as an Outstanding Reviewer of 2025 by the Journal of Computing in Civil Engineering.</span></li>
-        <li><span class="date">Mar 18–21, 2026</span><span class="what">Presented "EgoGen: Generating Egocentric Images on Construction Sites Using Diffusion Model" at CRC 2026.</span></li>
-        <li><span class="date">Dec 7–10, 2025</span><span class="what">Presented "GenVision: Enhancing Construction Safety Monitoring with Synthetic Image Generation" at WSC 2025.</span></li>
-        <li><span class="date">Aug 2025</span><span class="what">Received the 2025 ASCE Best Data Award.</span></li>
-        <li><span class="date">Apr 24, 2025</span><span class="what">Gave an invited talk "Multiscale Conditional Diffusion on Image Generation" at Colorado School of Mines, hosted by the IEEE Student Branch.</span></li>
-        <li><span class="date">Aug 2024</span><span class="what">Began the Ph.D. program in Robotics at Colorado School of Mines, advised by Dr. Yangming Shi.</span></li>
-        <li><span class="date">Jul 28–31, 2024</span><span class="what">Presented "An Open-Vocabulary Framework for Efficient 2D–3D Visual Data Annotation in Indoor and Outdoor Built Environments" at i3CE 2024.</span></li>
-        <li><span class="date">May 2024</span><span class="what">Earned an M.S. in Computer Science from the University of Southern California.</span></li>
-        <li><span class="date">Feb 11–13, 2024</span><span class="what">Presented "A Hybrid 2D–3D Zero-shot Framework for Photogrammetric Data Segmentation" at Geo Week 2024.</span></li>
-        <li><span class="date">Nov 27–Dec 1, 2023</span><span class="what">Presented "USC-ICT Semantic Terrain Points Labeling System" at I/ITSEC 2023.</span></li>
-        <li><span class="date">Jun 2023</span><span class="what">Started as a student research intern at USC-ICT (Geospatial Terrain Research Group), supervised by Dr. Meida Chen.</span></li>
-        <li><span class="date">Aug 2022</span><span class="what">Began the M.S. program in Computer Science at the University of Southern California.</span></li>
-      </ul>
-    </details>
   </section>
 
   <!-- ===== Contact ===== -->
