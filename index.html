@@ -126,7 +126,8 @@ h2.title{margin:0 0 26px;font-size:26px;letter-spacing:-.01em;}
 .pcard:hover{border-color:var(--accent);box-shadow:0 10px 26px var(--shadow);}
 .pfig{background:var(--bg-alt);border-bottom:1px solid var(--border);position:relative;}
 .pfig.img{height:300px;display:flex;align-items:center;justify-content:center;padding:18px;}
-.pfig.img img{max-width:100%;max-height:100%;width:auto;object-fit:contain;border-radius:6px;}
+.pfig.img a{display:flex;align-items:center;justify-content:center;width:100%;height:100%;cursor:zoom-in;}
+.pfig.img img{max-width:100%;max-height:100%;width:auto;height:auto;object-fit:contain;border-radius:6px;}
 .pfig-ph{display:none;position:absolute;inset:0;align-items:center;justify-content:center;color:var(--text-soft);font-weight:700;font-size:20px;letter-spacing:.04em;}
 .pfig.noimg .pfig-ph{display:flex;}
 .pbody{padding:18px 18px 20px;}
@@ -135,6 +136,7 @@ h2.title{margin:0 0 26px;font-size:26px;letter-spacing:-.01em;}
 .tag{font-size:11.5px;font-weight:600;color:var(--text-soft);background:var(--bg-alt);border:1px solid var(--border);padding:2px 9px;border-radius:6px;}
 .pbody p{margin:0;font-size:14.5px;color:var(--text-soft);line-height:1.6;}
 .pbody p sub{font-size:.75em;line-height:0;position:relative;vertical-align:baseline;bottom:-.25em;}
+.pbody .meta{display:flex;flex-wrap:wrap;gap:7px;align-items:center;margin-top:12px;}
 
 /* ---------- News ---------- */
 .news{list-style:none;margin:0;padding:0;}
@@ -509,46 +511,22 @@ section[id]{scroll-margin-top:72px;}
     <h2 class="title">Projects</h2>
     <div class="projects-list">
 
-      <article class="pcard" id="curewm">
-        <div class="pfig img"><img src="curewm.jpg" alt="CureWM overview — execution-verified counterfactual actions used to post-train a released world model" onerror="this.closest('.pfig').classList.add('noimg')"><span class="pfig-ph">CureWM</span></div>
+      <article class="pcard" id="fastvla">
+        <div class="pfig img"><a href="FastVLA.jpg" target="_blank" rel="noopener" aria-label="Open the FastVLA figure at full size"><img src="FastVLA.jpg" alt="FastVLA overview" width="2248" height="704" loading="lazy" decoding="async" onerror="this.closest('.pfig').classList.add('noimg')"></a><span class="pfig-ph">FastVLA</span></div>
         <div class="pbody">
-          <h3>CureWM</h3>
-          <div class="tags"><span class="tag">World Models</span><span class="tag">Robot Learning</span><span class="tag">Failure Data</span></div>
-          <p>World Models Dream of Success: robot world models used for policy evaluation, planning and synthetic
-          data generation must tell successful actions apart from failures, yet across four released checkpoints
-          from two architecture families they respond weakly to action changes and predict success-like outcomes
-          for verified failures. CureWM repairs released checkpoints without changing their architecture or
-          training objective: it perturbs successful demonstrations across a severity grid, verifies the outcomes
-          by execution in simulation or on hardware, and fine-tunes on the resulting failures and surviving
-          successes alongside nominal data. On 484 held-out LIBERO failure counterfactuals, optimism falls from
-          80% after fine-tuning on the official data to 38% on average across four CureWM models; on a physical
-          robot arm, success-like failure predictions drop from 90% to 33%. With failure counts, successful replay
-          data and training budget matched, counterfactual failures yield a success–failure value gap of 0.124,
-          versus 0.014 for freshly collected on-policy failures.</p>
-        </div>
-      </article>
-
-      <article class="pcard" id="prede">
-        <div class="pfig img"><img src="prede.jpg" alt="PreDE overview — closed-loop calibration, offline prediction and real-robot validation" onerror="this.closest('.pfig').classList.add('noimg')"><span class="pfig-ph">PreDE</span></div>
-        <div class="pbody">
-          <h3>PreDE</h3>
-          <div class="tags"><span class="tag">WAM</span><span class="tag">Quantization</span><span class="tag">Offline Prediction</span></div>
-          <p>PreDE (Predict Before You Deploy) is a policy-calibrated framework that predicts whether a
-          quantization configuration will degrade a world action model's task performance before it is ever run
-          in closed loop. From the closed-loop outcomes of a small development set, it calibrates two thresholds
-          on offline action deviation, then accepts, rejects, or defers each new configuration using only a fixed
-          observation log and cached reference actions. Across five WAMs (Cosmos Policy, UVA, mimic-video,
-          RynnVLA-002 and Fast-WAM) and four benchmark settings, task losses cannot be explained by bit width
-          alone or by a shared deviation threshold. On 28 held-out configurations from two policies, PreDE issued
-          21 decisions (75% coverage) before observing any closed-loop outcome, all matching the observed labels.
-          In 450 Franka Research 3 trials, every configuration assigned to a high-deviation group showed
-          significant degradation, while W4A4 on the real robot delivered a 1.37× action-query speedup and about
-          44% lower peak memory.</p>
+          <h3>FastVLA</h3>
+          <div class="tags"><span class="tag">VLA</span><span class="tag">Token Compression</span><span class="tag">Training-Free</span></div>
+          <p>A training-free, task-aware, and temporally adaptive visual-token compression framework for
+          efficient closed-loop VLA inference. Across OpenVLA, OpenVLA-OFT and CogACT on LIBERO and SIMPLER it
+          reduces LLM-backbone FLOPs by 35–59% and action latency by 9–32% (1.09×–1.46× speedup) while
+          maintaining task success. On a physical Franka Research 3 robot it cuts action-prediction latency by
+          20% (1.25× speedup) at comparable success.</p>
+          <div class="meta"><span class="venue">WACV 2027</span><a class="plink" href="https://arxiv.org/abs/2610.22146" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/FastVLA" target="_blank" rel="noopener">Code ↗</a></div>
         </div>
       </article>
 
       <article class="pcard" id="vlaquantbench">
-        <div class="pfig img"><img src="vlaquantbench.jpg" alt="VLAQuantBench overview — evaluation axes across VLA models, quantization formats, layer scopes and benchmarks" onerror="this.closest('.pfig').classList.add('noimg')"><span class="pfig-ph">VLAQuantBench</span></div>
+        <div class="pfig img"><a href="vlaquantbench.jpg" target="_blank" rel="noopener" aria-label="Open the VLAQuantBench figure at full size"><img src="vlaquantbench.jpg" alt="VLAQuantBench overview — evaluation axes across VLA models, quantization formats, layer scopes and benchmarks" width="1600" height="528" loading="lazy" decoding="async" onerror="this.closest('.pfig').classList.add('noimg')"></a><span class="pfig-ph">VLAQuantBench</span></div>
         <div class="pbody">
           <h3>VLAQuantBench</h3>
           <div class="tags"><span class="tag">VLA</span><span class="tag">Quantization</span><span class="tag">PTQ Benchmark</span></div>
@@ -556,40 +534,56 @@ section[id]{scroll-margin-top:72px;}
           94,574 simulation episodes covering OpenVLA-OFT, π<sub>0</sub>, π<sub>0.5</sub> and X-VLA on LIBERO, with
           X-VLA further evaluated on SIMPLER, CALVIN and VLABench. Holding a shared round-to-nearest quantizer
           fixed while varying numerical format and layer scope, it shows that quantization sensitivity is neither
-          monotone nor additive — under uncalibrated W4A4, expanding a π<sub>0.5</sub> action-head subset from 126
-          to 167 quantized layers raises success from 7.0% to 70.5%. For OpenVLA-OFT, protecting a single
-          28,672-parameter output projection restores near-baseline success. The results identify concrete,
-          recipe-dependent precision assignments rather than universal layer-sensitivity rules, and are
-          complemented by real-kernel memory and latency measurements and a physical Franka Research 3 study.</p>
+          monotone nor additive. Under uncalibrated W4A4, expanding a π<sub>0.5</sub> action-head subset from 126
+          to 167 quantized layers raises success from 7.0% to 70.5%.</p>
+          <div class="meta"><span class="status">Under Review</span><a class="plink" href="https://arxiv.org/abs/2609.25376" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/VLAQuantBench" target="_blank" rel="noopener">Code ↗</a></div>
         </div>
       </article>
 
-      <article class="pcard">
-        <div class="pfig img"><img src="FastVLA.jpg" alt="FastVLA overview" onerror="this.closest('.pfig').classList.add('noimg')"><span class="pfig-ph">FastVLA</span></div>
+      <article class="pcard" id="prede">
+        <div class="pfig img"><a href="prede.jpg" target="_blank" rel="noopener" aria-label="Open the PreDE figure at full size"><img src="prede.jpg" alt="PreDE overview — closed-loop calibration, offline prediction and real-robot validation" width="1600" height="635" loading="lazy" decoding="async" onerror="this.closest('.pfig').classList.add('noimg')"></a><span class="pfig-ph">PreDE</span></div>
         <div class="pbody">
-          <h3>FastVLA</h3>
-          <div class="tags"><span class="tag">VLA</span><span class="tag">Token Compression</span><span class="tag">Training-Free</span></div>
-          <p>A training-free, task-aware, and temporally adaptive visual-token compression framework for
-          efficient closed-loop VLA inference. At each step it scores token importance via task-to-vision
-          attention and sets the compression rate from the importance-distribution uniformity, measured by an
-          inverse-Simpson metric with online sliding-window calibration. Across OpenVLA, OpenVLA-OFT and CogACT
-          on LIBERO and SIMPLER it reduces LLM-backbone FLOPs by 35–59% and action latency by 9–32%
-          (1.09×–1.46× speedup) while maintaining task success; on a physical Franka Research 3 robot it cuts
-          action-prediction latency by 20% (1.25× speedup) at comparable success.</p>
+          <h3>PreDE</h3>
+          <div class="tags"><span class="tag">WAM</span><span class="tag">Quantization</span><span class="tag">Offline Prediction</span></div>
+          <p>PreDE (Predict Before You Deploy) is a policy-calibrated framework that predicts whether a
+          quantization configuration will degrade a world action model's task performance before it is ever run
+          in closed loop. On 28 held-out configurations from two policies, PreDE issued 21 decisions (75%
+          coverage) before observing any closed-loop outcome, all matching the observed labels. In 450 Franka
+          Research 3 trials, every configuration assigned to a high-deviation group showed significant
+          degradation, while W4A4 on the real robot delivered a 1.37× action-query speedup and about 44% lower
+          peak memory.</p>
+          <div class="meta"><span class="status">Under Review</span><a class="plink" href="https://arxiv.org/abs/2609.19441" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/PreDE" target="_blank" rel="noopener">Code ↗</a></div>
         </div>
       </article>
 
-      <article class="pcard">
-        <div class="pfig img"><img src="lowdiff.jpg" alt="LowDiff model architecture — one U-Net shared across resolutions; each higher-resolution stage is conditioned on the upsampled lower-resolution noisy image" onerror="this.closest('.pfig').classList.add('noimg')"><span class="pfig-ph">LowDiff</span></div>
+      <article class="pcard" id="curewm">
+        <div class="pfig img"><a href="curewm.jpg" target="_blank" rel="noopener" aria-label="Open the CureWM figure at full size"><img src="curewm.jpg" alt="CureWM overview — execution-verified counterfactual actions used to post-train a released world model" width="1600" height="673" loading="lazy" decoding="async" onerror="this.closest('.pfig').classList.add('noimg')"></a><span class="pfig-ph">CureWM</span></div>
+        <div class="pbody">
+          <h3>CureWM</h3>
+          <div class="tags"><span class="tag">World Models</span><span class="tag">Robot Learning</span><span class="tag">Failure Data</span></div>
+          <p>Across four released checkpoints from two architecture families, robot world models respond weakly to
+          action changes and predict success-like outcomes for verified failures. CureWM repairs released
+          checkpoints without changing their architecture or training objective: it perturbs successful
+          demonstrations across a severity grid, verifies the outcomes by execution in simulation or on hardware,
+          and fine-tunes on the resulting failures and surviving successes alongside nominal data. On 484
+          held-out LIBERO failure counterfactuals, optimism falls from 80% after fine-tuning on the official data
+          to 38% on average across four CureWM models, and on a physical robot arm, success-like failure
+          predictions drop from 90% to 33%.</p>
+          <div class="meta"><span class="status">Under Review</span><a class="plink" href="https://arxiv.org/abs/2610.09134" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/CureWM" target="_blank" rel="noopener">Code ↗</a></div>
+        </div>
+      </article>
+
+      <article class="pcard" id="lowdiff">
+        <div class="pfig img"><a href="lowdiff.jpg" target="_blank" rel="noopener" aria-label="Open the LowDiff figure at full size"><img src="lowdiff.jpg" alt="LowDiff model architecture — one U-Net shared across resolutions; each higher-resolution stage is conditioned on the upsampled lower-resolution noisy image" width="1600" height="889" loading="lazy" decoding="async" onerror="this.closest('.pfig').classList.add('noimg')"></a><span class="pfig-ph">LowDiff</span></div>
         <div class="pbody">
           <h3>LowDiff</h3>
           <div class="tags"><span class="tag">Diffusion</span><span class="tag">Efficient Sampling</span><span class="tag">Image Generation</span></div>
           <p>A cascaded diffusion framework that generates increasingly higher-resolution outputs, but replaces
           the usual stack of stage-specific models with a single unified model that progressively refines images
-          from low to target resolution. It reaches comparable or better quality with far fewer high-resolution
-          sampling steps and applies to both pixel-space and latent-space diffusion. Across CIFAR-10, FFHQ and
-          ImageNet (conditional and unconditional) it delivers 50–80% throughput gains — e.g. FID 1.94 on
-          conditional CIFAR-10 and FID 1.59 on ImageNet-256 (LightningDiT-XL/1) — while maintaining quality.</p>
+          from low to target resolution. Across CIFAR-10, FFHQ and ImageNet (conditional and unconditional) it
+          delivers 50–80% throughput gains while maintaining quality, e.g. FID 1.94 on conditional CIFAR-10 and
+          FID 1.59 on ImageNet-256 (LightningDiT-XL/1).</p>
+          <div class="meta"><span class="status">Preprint</span><a class="plink" href="https://arxiv.org/abs/2509.15342" target="_blank" rel="noopener">arXiv ↗</a><a class="plink" href="https://github.com/jiuyixu25/LowDiff" target="_blank" rel="noopener">Code ↗</a></div>
         </div>
       </article>
     </div>
